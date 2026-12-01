@@ -1,0 +1,21 @@
+# Archivos generados
+lex.yy.c
+parser.tab.c
+parser.tab.h
+parser.output
+slimc
+*.exe
+*.o
+
+# Sistema / editores
+.DS_Store
+.vscode/
+.idea/
+
+# Herramientas de IA (no son parte del trabajo)
+CLAUDE.md
+AGENTS.md
+.claude/
+.agents/
+skills/
+graphify-out/
